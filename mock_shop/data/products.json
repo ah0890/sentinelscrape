@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "name": "Cascade GPS Smartwatch",
+    "category": "Smartwatches",
+    "price": 377.58,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "limited_stock",
+    "description": "The Cascade GPS Smartwatch delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 2,
+    "name": "Vertex GPS Smartwatch",
+    "category": "Smartwatches",
+    "price": 332.65,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "in_stock",
+    "description": "The Vertex GPS Smartwatch delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 3,
+    "name": "Kestrel Gaming Laptop",
+    "category": "Laptops",
+    "price": 190.9,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "in_stock",
+    "description": "The Kestrel Gaming Laptop delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 4,
+    "name": "Photon Ergonomic Vertical Mouse",
+    "category": "Mice",
+    "price": 128.89,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "in_stock",
+    "description": "The Photon Ergonomic Vertical Mouse delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 5,
+    "name": "Kestrel Desktop Speaker Set",
+    "category": "Speakers",
+    "price": 1260.32,
+    "currency": "USD",
+    "rating": 5.0,
+    "availability": "in_stock",
+    "description": "The Kestrel Desktop Speaker Set delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 6,
+    "name": "Aerowave Streaming Webcam",
+    "category": "Webcams",
+    "price": 1847.14,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "out_of_stock",
+    "description": "The Aerowave Streaming Webcam delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 7,
+    "name": "Argent 1080p Webcam",
+    "category": "Webcams",
+    "price": 1298.92,
+    "currency": "USD",
+    "rating": 3.0,
+    "availability": "out_of_stock",
+    "description": "The Argent 1080p Webcam delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 8,
+    "name": "Photon Smart Speaker",
+    "category": "Speakers",
+    "price": 1890.87,
+    "currency": "USD",
+    "rating": 4.0,
+    "availability": "limited_stock",
+    "description": "The Photon Smart Speaker delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 9,
+    "name": "Sable Wireless Keyboard",
+    "category": "Keyboards",
+    "price": 1279.92,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "in_stock",
+    "description": "The Sable Wireless Keyboard delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 10,
+    "name": "Kestrel 13\" Convertible Laptop",
+    "category": "Laptops",
+    "price": 282.5,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "out_of_stock",
+    "description": "The Kestrel 13\" Convertible Laptop delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 11,
+    "name": "Halcyon Wireless Headphones",
+    "category": "Headphones",
+    "price": 1130.12,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "in_stock",
+    "description": "The Halcyon Wireless Headphones delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 12,
+    "name": "Nimbus Kids Smartwatch",
+    "category": "Smartwatches",
+    "price": 1389.03,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "in_stock",
+    "description": "The Nimbus Kids Smartwatch delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 13,
+    "name": "Cascade 10\" Tablet",
+    "category": "Tablets",
+    "price": 1722.18,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "in_stock",
+    "description": "The Cascade 10\" Tablet delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 14,
+    "name": "Aerowave Gaming Mouse",
+    "category": "Mice",
+    "price": 938.57,
+    "currency": "USD",
+    "rating": 3.0,
+    "availability": "in_stock",
+    "description": "The Aerowave Gaming Mouse delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 15,
+    "name": "Vertex Compact Travel Mouse",
+    "category": "Mice",
+    "price": 1554.11,
+    "currency": "USD",
+    "rating": 5.0,
+    "availability": "out_of_stock",
+    "description": "The Vertex Compact Travel Mouse delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 16,
+    "name": "Tundra 24\" IPS Monitor",
+    "category": "Monitors",
+    "price": 1537.39,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "out_of_stock",
+    "description": "The Tundra 24\" IPS Monitor delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 17,
+    "name": "Orbital Hybrid Smartwatch",
+    "category": "Smartwatches",
+    "price": 889.73,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "in_stock",
+    "description": "The Orbital Hybrid Smartwatch delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 18,
+    "name": "Argent Earbuds",
+    "category": "Headphones",
+    "price": 434.42,
+    "currency": "USD",
+    "rating": 4.0,
+    "availability": "in_stock",
+    "description": "The Argent Earbuds delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 19,
+    "name": "Ridgeline Gaming Laptop",
+    "category": "Laptops",
+    "price": 1707.9,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "in_stock",
+    "description": "The Ridgeline Gaming Laptop delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 20,
+    "name": "Ridgeline Streaming Webcam",
+    "category": "Webcams",
+    "price": 229.71,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "limited_stock",
+    "description": "The Ridgeline Streaming Webcam delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 21,
+    "name": "Halcyon Wireless Headphones",
+    "category": "Headphones",
+    "price": 1414.1,
+    "currency": "USD",
+    "rating": 3.0,
+    "availability": "in_stock",
+    "description": "The Halcyon Wireless Headphones delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 22,
+    "name": "Zephyr Kids Tablet",
+    "category": "Tablets",
+    "price": 1644.0,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "in_stock",
+    "description": "The Zephyr Kids Tablet delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 23,
+    "name": "Ridgeline Ergonomic Keyboard",
+    "category": "Keyboards",
+    "price": 1215.08,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "in_stock",
+    "description": "The Ridgeline Ergonomic Keyboard delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 24,
+    "name": "Cascade Compact 60% Keyboard",
+    "category": "Keyboards",
+    "price": 1604.55,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "in_stock",
+    "description": "The Cascade Compact 60% Keyboard delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 25,
+    "name": "Photon 27\" QHD Monitor",
+    "category": "Monitors",
+    "price": 1627.99,
+    "currency": "USD",
+    "rating": 4.5,
+    "availability": "limited_stock",
+    "description": "The Photon 27\" QHD Monitor delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 26,
+    "name": "Ridgeline Smart Speaker",
+    "category": "Speakers",
+    "price": 1832.99,
+    "currency": "USD",
+    "rating": 5.0,
+    "availability": "in_stock",
+    "description": "The Ridgeline Smart Speaker delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 27,
+    "name": "Marlin Conference Webcam",
+    "category": "Webcams",
+    "price": 1140.26,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "in_stock",
+    "description": "The Marlin Conference Webcam delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 28,
+    "name": "Solstice Mesh WiFi System",
+    "category": "Networking",
+    "price": 377.0,
+    "currency": "USD",
+    "rating": 3.0,
+    "availability": "in_stock",
+    "description": "The Solstice Mesh WiFi System delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 29,
+    "name": "Tundra Wireless Keyboard",
+    "category": "Keyboards",
+    "price": 1024.17,
+    "currency": "USD",
+    "rating": 3.0,
+    "availability": "limited_stock",
+    "description": "The Tundra Wireless Keyboard delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 30,
+    "name": "Sable 34\" Ultrawide Monitor",
+    "category": "Monitors",
+    "price": 1344.59,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "in_stock",
+    "description": "The Sable 34\" Ultrawide Monitor delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 31,
+    "name": "Ridgeline 5G Mobile Hotspot",
+    "category": "Networking",
+    "price": 556.26,
+    "currency": "USD",
+    "rating": 4.0,
+    "availability": "out_of_stock",
+    "description": "The Ridgeline 5G Mobile Hotspot delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 32,
+    "name": "Aerowave Desktop Speaker Set",
+    "category": "Speakers",
+    "price": 1126.26,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "in_stock",
+    "description": "The Aerowave Desktop Speaker Set delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 33,
+    "name": "Marlin Compact 60% Keyboard",
+    "category": "Keyboards",
+    "price": 1880.29,
+    "currency": "USD",
+    "rating": 4.0,
+    "availability": "out_of_stock",
+    "description": "The Marlin Compact 60% Keyboard delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 34,
+    "name": "Vantage 16\" Creator Laptop",
+    "category": "Laptops",
+    "price": 1252.21,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "limited_stock",
+    "description": "The Vantage 16\" Creator Laptop delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 35,
+    "name": "Kestrel 4K Webcam",
+    "category": "Webcams",
+    "price": 1509.1,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "in_stock",
+    "description": "The Kestrel 4K Webcam delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 36,
+    "name": "Grove Smart Speaker",
+    "category": "Speakers",
+    "price": 247.48,
+    "currency": "USD",
+    "rating": 3.0,
+    "availability": "in_stock",
+    "description": "The Grove Smart Speaker delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 37,
+    "name": "Kestrel Gaming Mouse",
+    "category": "Mice",
+    "price": 1453.51,
+    "currency": "USD",
+    "rating": 4.0,
+    "availability": "out_of_stock",
+    "description": "The Kestrel Gaming Mouse delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 38,
+    "name": "Halcyon 27\" QHD Monitor",
+    "category": "Monitors",
+    "price": 734.25,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "in_stock",
+    "description": "The Halcyon 27\" QHD Monitor delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 39,
+    "name": "Lumen Noise-Cancelling Headphones",
+    "category": "Headphones",
+    "price": 970.06,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "in_stock",
+    "description": "The Lumen Noise-Cancelling Headphones delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 40,
+    "name": "Ember WiFi 6 Router",
+    "category": "Networking",
+    "price": 1426.18,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "out_of_stock",
+    "description": "The Ember WiFi 6 Router delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 41,
+    "name": "Kestrel Kids Tablet",
+    "category": "Tablets",
+    "price": 476.82,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "limited_stock",
+    "description": "The Kestrel Kids Tablet delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 42,
+    "name": "Marlin WiFi 6 Router",
+    "category": "Networking",
+    "price": 329.51,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "limited_stock",
+    "description": "The Marlin WiFi 6 Router delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 43,
+    "name": "Grove 8\" Mini Tablet",
+    "category": "Tablets",
+    "price": 543.53,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "out_of_stock",
+    "description": "The Grove 8\" Mini Tablet delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 44,
+    "name": "Halcyon Portable USB-C Monitor",
+    "category": "Monitors",
+    "price": 168.13,
+    "currency": "USD",
+    "rating": 3.0,
+    "availability": "out_of_stock",
+    "description": "The Halcyon Portable USB-C Monitor delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 45,
+    "name": "Halcyon Gaming Mouse",
+    "category": "Mice",
+    "price": 1602.33,
+    "currency": "USD",
+    "rating": 4.0,
+    "availability": "in_stock",
+    "description": "The Halcyon Gaming Mouse delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 46,
+    "name": "Nimbus 13\" Convertible Laptop",
+    "category": "Laptops",
+    "price": 774.18,
+    "currency": "USD",
+    "rating": 2.5,
+    "availability": "out_of_stock",
+    "description": "The Nimbus 13\" Convertible Laptop delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 47,
+    "name": "Ironclad Fitness Smartwatch",
+    "category": "Smartwatches",
+    "price": 115.1,
+    "currency": "USD",
+    "rating": 5.0,
+    "availability": "in_stock",
+    "description": "The Ironclad Fitness Smartwatch delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 48,
+    "name": "Solstice Mesh WiFi System",
+    "category": "Networking",
+    "price": 126.92,
+    "currency": "USD",
+    "rating": 4.0,
+    "availability": "in_stock",
+    "description": "The Solstice Mesh WiFi System delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 49,
+    "name": "Lumen 10\" Tablet",
+    "category": "Tablets",
+    "price": 202.22,
+    "currency": "USD",
+    "rating": 3.5,
+    "availability": "limited_stock",
+    "description": "The Lumen 10\" Tablet delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  },
+  {
+    "id": 50,
+    "name": "Orbital Earbuds",
+    "category": "Headphones",
+    "price": 659.66,
+    "currency": "USD",
+    "rating": 3.0,
+    "availability": "in_stock",
+    "description": "The Orbital Earbuds delivers reliable performance for everyday use, backed by a 1-year manufacturer warranty."
+  }
+]

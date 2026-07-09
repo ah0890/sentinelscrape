@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}SentinelShop — All Products{% endblock %}
+{% block content %}
+<div class="product-grid">
+  {% for product in products %}
+  <div class="product-card">
+    <a href="/product/{{ product.id }}">
+      <div class="product-category">{{ product.category }}</div>
+      <h3 class="product-name">{{ product.name }}</h3>
+      <div class="product-price">${{ "%.2f"|format(product.price) }}</div>
+      <div class="product-rating">{{ product.rating }} / 5</div>
+      <div class="product-availability badge-{{ product.availability }}">
+        {{ product.availability | availability_label }}
+      </div>
+    </a>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

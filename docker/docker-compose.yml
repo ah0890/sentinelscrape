@@ -1,0 +1,70 @@
+name: sentinelscrape
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-sentinelscrape}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+      POSTGRES_DB: ${POSTGRES_DB:-sentinelscrape}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-sentinelscrape}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  mock_shop:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    command: ["python", "mock_shop/app.py"]
+    env_file:
+      - ../.env
+    environment:
+      MOCK_SHOP_HOST: "0.0.0.0"
+      MOCK_SHOP_PORT: "5000"
+      ENVIRONMENT: production # disables Flask's debug reloader inside the container
+    ports:
+      - "5000:5000"
+
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    env_file:
+      - ../.env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-sentinelscrape}:${POSTGRES_PASSWORD:-changeme}@postgres:5432/${POSTGRES_DB:-sentinelscrape}
+      MOCK_SHOP_BASE_URL: http://mock_shop:5000
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mock_shop:
+        condition: service_started
+
+  scraper:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.scraper
+    env_file:
+      - ../.env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-sentinelscrape}:${POSTGRES_PASSWORD:-changeme}@postgres:5432/${POSTGRES_DB:-sentinelscrape}
+      MOCK_SHOP_BASE_URL: http://mock_shop:5000
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mock_shop:
+        condition: service_started
+    profiles:
+      - tools # on-demand only: `docker compose run scraper scrapy crawl <name>`
+
+volumes:
+  postgres_data:

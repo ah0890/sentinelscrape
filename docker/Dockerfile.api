@@ -1,0 +1,24 @@
+# Serves the FastAPI backend. Also reused (with a different `command:` in
+# docker-compose.yml) to run the mock shop — both are lightweight Python web
+# apps sharing the same requirements.txt and full source copy, so a second
+# near-identical Dockerfile would just be duplication.
+#
+# The full repo is copied in (not just api/) because the API's spider-run
+# trigger shells out to `scrapy crawl <name>` from inside this same
+# container (see api/services/scheduler.py) — scraper/ has to be present
+# alongside api/ for that to work.
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/app
+
+EXPOSE 8000
+
+CMD ["sh", "-c", "alembic upgrade head && uvicorn api.main:app --host 0.0.0.0 --port 8000"]

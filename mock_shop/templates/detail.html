@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ product.name }} — SentinelShop{% endblock %}
+{% block content %}
+<div class="product-detail">
+  <div class="product-category">{{ product.category }}</div>
+  <h1 class="product-name">{{ product.name }}</h1>
+  <div class="product-price">${{ "%.2f"|format(product.price) }} {{ product.currency }}</div>
+  <div class="product-rating">{{ product.rating }} / 5</div>
+  <div class="product-availability badge-{{ product.availability }}">
+    {{ product.availability | availability_label }}
+  </div>
+  <p class="product-description">{{ product.description }}</p>
+  <a href="/">&larr; Back to all products</a>
+</div>
+{% endblock %}
